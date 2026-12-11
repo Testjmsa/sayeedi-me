@@ -257,7 +257,7 @@ const CONTACT = {
   const wa = CONTACT.whatsapp.replace(/\D/g, ""), msg = encodeURIComponent("আসসালামু আলাইকুম, আমি ওয়েবসাইট + CRM-এর ব্যাপারে জানতে চাই।");
   const set = (k, text, href) => { const r = document.querySelector('[data-c="' + k + '"]'); if (!r) return;
     if (!text) { r.remove(); return; } const a = r.querySelector("a"); a.textContent = text; a.href = href; };
-  set("whatsapp", wa && "+" + wa, "https://wa.me/" + wa + "?text=" + msg);
+  set("whatsapp", wa && wa.replace(/^880(\d{4})(\d{6})$/, "+880 $1-$2"), "https://wa.me/" + wa + "?text=" + msg);
   set("phone", CONTACT.phone, "tel:" + CONTACT.phone.replace(/[^\d+]/g, ""));
   set("facebook", CONTACT.facebook && CONTACT.facebook.replace(/^https?:\/\/(www\.)?/, ""), CONTACT.facebook);
   set("email", CONTACT.email, "mailto:" + CONTACT.email);
