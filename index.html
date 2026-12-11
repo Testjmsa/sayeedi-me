@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sayeedi.me — Study Abroad Agency Website + CRM</title>
+<meta name="description" content="স্টাডি অ্যাব্রড আর IELTS এজেন্সির জন্য রেডিমেড ওয়েবসাইট + অফিসের CRM + Student Portal। লঞ্চ অফার ৳৯৯৯ থেকে। লাইভ ডেমো: demo.sayeedi.me">
+<link rel="canonical" href="https://sayeedi.me/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#072f2c">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sayeedi.me/">
+<meta property="og:site_name" content="sayeedi.me">
+<meta property="og:title" content="রেডিমেড ওয়েবসাইট + অফিসের CRM — sayeedi.me">
+<meta property="og:description" content="Lead, follow-up, ভিসা, EMGS, IELTS আর টাকার হিসাব এক জায়গায়। লঞ্চ অফার ৳৯৯৯ থেকে, লাইভ ডেমো নিজে চালিয়ে দেখুন।">
+<meta property="og:image" content="https://sayeedi.me/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Bold.ttf") format("truetype");font-weight:700 800}
+:root{--p:#0f6e68;--p2:#13897f;--ps:#e5f4f2;--o:#ef7d32;--os:#fdeee2;--ink:#12201f;--ink2:#3c4c4b;--mut:#667877;--bg:#f4f9f8;--line:#d8e7e4;--dark:#072f2c}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Plus Jakarta Sans","Li Ador Noirrit",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{line-height:1.2;margin:0 0 .4em;letter-spacing:-.01em}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--o)}
+.kicker::before{content:"";width:22px;height:2px;background:var(--o)}
+
+/* hero */
+.hero{background:radial-gradient(900px 420px at 90% -10%,rgba(239,125,50,.28),transparent 60%),linear-gradient(140deg,#072f2c 0%,#0c5550 60%,#0f6e68 100%);color:#fff;padding:34px 0 0;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:58px}.brand b{font-size:1.2rem;display:block}.brand small{opacity:.75;font-size:.8rem;letter-spacing:.14em}
+.tag{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:.85rem;background:rgba(255,255,255,.08)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:48px 0 0}
+.hero h1{font-size:2.9rem;font-weight:800;color:#fff}.hero h1 span{color:#ffc9a3}
+.hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.85);max-width:520px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 13px;font-size:.88rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:40px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:.85em 1.4em;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-o{background:var(--o);color:#3a1a04}.btn-w{background:#fff;color:var(--p)}
+.shot-hero{border-radius:16px 16px 0 0;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border:6px solid rgba(255,255,255,.12);border-bottom:0;align-self:end}
+
+/* stats */
+.stats{padding:26px 0;background:#fff;border-bottom:1px solid var(--line)}.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat b{display:block;font-size:1.9rem;color:var(--p);font-weight:800}.stat span{color:var(--mut);font-size:.92rem}
+
+section{padding:64px 0}
+.sec-h{max-width:720px;margin-bottom:28px}.sec-h h2{font-size:2rem}.sec-h p{color:var(--ink2);font-size:1.05rem}
+
+/* three parts */
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.part{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 1px 2px rgba(10,35,35,.04),0 10px 30px -18px rgba(10,35,35,.25)}
+.part .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--ps);color:var(--p);font-size:1.4rem;margin-bottom:12px}
+.part:nth-child(2) .ic{background:var(--os);color:var(--o)}
+.part h3{font-size:1.25rem}
+.part ul{margin:0;padding:0;list-style:none}
+.part li{padding:6px 0 6px 26px;position:relative;font-size:.95rem;color:var(--ink2);border-top:1px dashed var(--line)}
+.part li:first-child{border-top:0}
+.part li::before{content:"✓";position:absolute;left:0;top:6px;color:var(--p);font-weight:800}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.fig figcaption{padding:12px 16px;font-weight:600;font-size:.95rem}
+.fig figcaption small{display:block;color:var(--mut);font-weight:400}
+.fig.mobile{display:grid;grid-template-columns:230px 1fr;align-items:stretch}
+.fig.mobile .stage{display:grid;place-items:center;padding:22px 0;background:radial-gradient(160px 160px at 70% 80%,rgba(239,125,50,.22),transparent 70%),linear-gradient(160deg,var(--ps),#cfe9e5);border-right:1px solid var(--line)}
+.phone-mock{position:relative;width:158px;padding:7px;border-radius:30px;background:#12191e;box-shadow:0 22px 40px -18px rgba(7,47,44,.65),inset 0 0 0 1.5px #2c363d}
+.phone-mock::before{content:"";position:absolute;top:13px;left:50%;transform:translateX(-50%);width:46px;height:13px;border-radius:10px;background:#12191e;z-index:2}
+.phone-mock::after{content:"";position:absolute;right:-3px;top:78px;width:3px;height:34px;border-radius:0 3px 3px 0;background:#2c363d}
+.phone-mock img{width:100%;aspect-ratio:375/812;object-fit:cover;object-position:top;border-radius:23px;display:block}
+.fig.mobile figcaption{align-self:center;padding:18px 20px}
+.fig.mobile ul{list-style:none;padding:0;margin:10px 0 0;font-size:.88rem;font-weight:500;color:var(--ink2)}
+.fig.mobile li{padding:3px 0 3px 22px;position:relative}.fig.mobile li::before{content:"✓";position:absolute;left:0;color:var(--o);font-weight:800}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why div{background:var(--ps);border-radius:16px;padding:20px}
+.why b{display:block;font-size:1.05rem;margin-bottom:4px;color:var(--dark)}
+.why span{color:var(--ink2);font-size:.94rem}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.pkg{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.pkg.best{border-color:var(--p);box-shadow:0 24px 50px -24px rgba(15,110,104,.55);position:relative}
+.pkg.best::before{content:"সবচেয়ে জনপ্রিয়";position:absolute;top:-13px;left:24px;background:var(--o);color:#3a1a04;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.pkg h3{font-size:1.2rem;margin:0}.pkg .price{font-size:1.8rem;font-weight:800;color:var(--p);margin:10px 0 2px}
+.pkg .price small{font-size:.9rem;color:var(--mut);font-weight:500}
+.pkg .was{display:block;color:var(--mut);font-size:1rem;font-weight:600;text-decoration:line-through;text-decoration-color:#d9534f;margin-top:10px}
+.pkg .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
+.pkg .off{display:inline-block;align-self:flex-start;background:#d93a3a;color:#fff;font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.offer-bar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--os);border:1px dashed #f3a571;color:#8a3d0d;border-radius:14px;padding:10px 16px;font-weight:700;margin:0 0 22px;text-align:center}
+.brand .mk{width:52px;height:52px;border-radius:15px;background:#0e1116;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.brand .mk svg{width:38px;height:38px}
+.brand b em{font-style:normal;color:#ffb27a}
+.pkg ul{list-style:none;padding:0;margin:14px 0 0;flex:1}
+.pkg li{padding:5px 0 5px 24px;position:relative;font-size:.93rem;color:var(--ink2)}
+.pkg li::before{content:"✓";position:absolute;left:0;color:var(--o);font-weight:800}
+.note{color:var(--mut);font-size:.88rem;margin-top:14px}
+
+/* tech + contact */
+.tech{display:flex;flex-wrap:wrap;gap:10px}
+.tech span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:600;font-size:.93rem}
+.cta{background:linear-gradient(140deg,#072f2c,#0f6e68);color:#fff;border-radius:26px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+.cta h2{color:#fff;font-size:1.9rem}.cta p{color:rgba(255,255,255,.85)}
+.cta-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.cta-btns a{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.98rem}
+.cta-btns .wa{background:#25d366;color:#06301a}.cta-btns .dm{background:var(--o);color:#3a1a04}
+.cta-steps{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:.88rem;color:rgba(255,255,255,.8)}
+.cta-steps span::before{content:"✓ ";color:#ffc9a3;font-weight:800}
+.contact{background:#fff;color:var(--ink);border-radius:20px;padding:8px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45)}
+.contact .row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.contact .row:last-child{border:0}
+.contact .ic{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem}
+.contact .row small{display:block;color:var(--mut);font-size:.78rem;font-weight:600;letter-spacing:.02em}
+.contact .row b{display:block;font-size:1.02rem;font-weight:700;color:var(--ink)}
+.contact .row b a{color:inherit;text-decoration:none}.contact .row b a:hover{color:var(--o)}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:26px 0 40px}
+
+@media (max-width:860px){.hero-grid,.parts,.gal,.why,.pk,.cta{grid-template-columns:1fr}.stats-in{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:2.2rem}.fig.mobile{grid-template-columns:180px 1fr}.phone-mock{width:130px}}
+@media print{
+  @page{size:A4;margin:10mm}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:12px}
+  section{padding:26px 0;break-inside:avoid}.wrap{padding:0 6px}
+  .hero h1{font-size:2.1rem}.gal{gap:12px}.fig,.part,.pkg{break-inside:avoid}
+  .btns{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><span class="mk"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M66 33C62 27.5 56 25 49 25C39.5 25 33 30.5 33 38C33 46.5 40.5 48.5 50 50.5C60 52.5 67 55.5 67 63.5C67 71 60 76 50.5 76C42 76 36 72.5 33 66.5" fill="none" stroke="#fff" stroke-width="9.5" stroke-linecap="round"/><circle cx="77" cy="73" r="6.5" fill="#f07c2c"/></svg></span><div><b>sayeedi<em>.me</em></b><small>WEBSITE + CRM</small></div></div>
+      <span class="tag">বাংলা + English · মোবাইল-ফ্রেন্ডলি</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <span class="kicker" style="color:#ffc9a3">স্টাডি অ্যাব্রড এজেন্সির জন্য</span>
+        <h1>রেডিমেড ওয়েবসাইট <span>+ অফিসের CRM</span></h1>
+        <p class="lead">ওয়েবসাইট থেকে lead আসে সরাসরি CRM-এ। counsellor follow-up করেন, ফাইল, ভিসা, EMGS, IELTS ক্লাস আর টাকার হিসাব এক জায়গায়। student নিজের পোর্টালে সব দেখে।</p>
+        <div class="pills"><span class="pill">৪০+ মালয়েশিয়ান ইউনিভার্সিটি</span><span class="pill">লাইভ চ্যাট</span><span class="pill">Invoice প্রিন্ট</span><span class="pill">Student Portal</span><span class="pill">৯+ স্টাফ রোল</span></div>
+        <div class="btns"><a class="btn btn-o" href="#packages">প্যাকেজ দেখুন →</a><a class="btn btn-w" href="https://demo.sayeedi.me" target="_blank" rel="noopener">লাইভ ডেমো দেখুন</a></div>
+      </div>
+      <img class="shot-hero" src="screenshots/01-home-desktop.jpg" alt="Website home page">
+    </div>
+  </div>
+</header>
+
+<div class="stats"><div class="wrap stats-in">
+  <div class="stat"><b>৩-ইন-১</b><span>Website · CRM · Student portal</span></div>
+  <div class="stat"><b>৪০+</b><span>ইউনিভার্সিটি, ফি আর EMGS সহ</span></div>
+  <div class="stat"><b>১৫+</b><span>CRM-এর আলাদা পাতা</span></div>
+  <div class="stat"><b>০ টাকা</b><span>মাসিক সফটওয়্যার ভাড়া</span></div>
+</div></div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">কী কী পাচ্ছেন</span><h2>একটা প্যাকেজে পুরো অফিস</h2><p>আলাদা আলাদা সফটওয়্যার কিনতে হবে না। ওয়েবসাইট, অফিসের কাজ আর স্টুডেন্টের আপডেট এক জায়গায় জোড়া।</p></div>
+    <div class="parts">
+      <div class="part"><div class="ic">🌐</div><h3>ওয়েবসাইট</h3><ul>
+        <li>বাংলা + English, এক ক্লিকে ভাষা বদল</li><li>ইউনিভার্সিটি ক্যাটালগ: QS র‍্যাংক, প্রোগ্রাম, ফি</li><li>ফ্রি Eligibility চেক আর বিষয় বাছাইয়ের কুইজ</li><li>অফিস ভিজিট বুকিং (ক্যালেন্ডার)</li><li>Lead popup আর লাইভ চ্যাট বট</li><li>অফার ব্যানার, countdown সহ</li><li>ফোন, সোশ্যাল, অফার: এক ফাইলে বদলানো যায়</li></ul></div>
+      <div class="part"><div class="ic">📊</div><h3>অফিসের CRM</h3><ul>
+        <li>Students &amp; Leads, ডুপ্লিকেট ধরা, Excel import</li><li>Applications, Visa, Documents, EMGS %</li><li>IELTS সেন্টার: batch, attendance, mock</li><li>Invoice, payment, receipt, খরচ (BDT ↔ RM)</li><li>Missed follow-up alert, task, reminder</li><li>রোল অনুযায়ী অনুমতি, বেতন ও কমিশন</li><li>প্রত্যেক পদের জন্য বাংলা গাইড</li></ul></div>
+      <div class="part"><div class="ic">🎓</div><h3>Student Portal</h3><ul>
+        <li>Student ID + PIN দিয়ে লগইন</li><li>ফাইলের status আর যাত্রাপথ</li><li>আবেদন, ভিসার তারিখ, EMGS %</li><li>বাকি কাগজ আর বাকি টাকা</li><li>নিজে ডকুমেন্ট আপলোড</li><li>IELTS ক্লাস, Zoom লিংক, রেজাল্ট</li><li>counsellor-এর নাম, ছবি, নাম্বার</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">স্ক্রিনশট</span><h2>দেখতে কেমন</h2><p>সব ছবি আসল ডেমো থেকে নেওয়া। নাম, লোগো আর রং আপনার এজেন্সির মতো করে দেওয়া হবে।</p></div>
+    <div class="gal">
+      <figure class="fig"><img src="screenshots/03-universities.jpg" alt=""><figcaption>ইউনিভার্সিটি ক্যাটালগ<small>বিষয় অনুযায়ী ফিল্টার, লোগো, র‍্যাংক</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/04-eligibility.jpg" alt=""><figcaption>ফ্রি Eligibility চেক<small>স্টুডেন্ট নিজেই দেখে কোথায় পড়তে পারবে</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/08-crm-dashboard.jpg" alt=""><figcaption>CRM ড্যাশবোর্ড<small>আজকের follow-up, lead, টাকা, ভিসা এক নজরে</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/09-crm-students.jpg" alt=""><figcaption>Students &amp; Leads<small>status, counsellor, দেশ, priority দিয়ে খোঁজা</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/10-crm-finance.jpg" alt=""><figcaption>Finance &amp; Accounts<small>আয়, খরচ, বাকি টাকা, invoice প্রিন্ট</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/12-crm-ielts.jpg" alt=""><figcaption>IELTS সেন্টার<small>batch, উপস্থিতি, mock টেস্টের ফল</small></figcaption></figure>
+      <figure class="fig"><img src="screenshots/07-lead-popup.jpg" alt=""><figcaption>Lead popup<small>ভিজিটরের নাম-নাম্বার সরাসরি CRM-এ</small></figcaption></figure>
+      <figure class="fig mobile"><div class="stage"><div class="phone-mock"><img src="screenshots/11-mobile-home.jpg" alt="মোবাইলে ওয়েবসাইট"></div></div><figcaption>মোবাইলে পুরোপুরি চলে<small>বেশিরভাগ স্টুডেন্ট ফোন থেকে আসে, তাই ফোনের জন্য আলাদা করে সাজানো</small><ul><li>এক হাতে সহজে চালানো যায়</li><li>ফোনেই Eligibility চেক আর অফিস ভিজিট বুকিং</li><li>counsellor-ও ফোন থেকে CRM দেখতে পারেন</li></ul></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">কেন এটা</span><h2>এজেন্সির মালিকরা কেন পছন্দ করেন</h2></div>
+    <div class="why">
+      <div><b>ডেটা আপনার নিজের</b><span>সব student-এর তথ্য আপনার নিজের database-এ, অন্য কোম্পানির সার্ভারে আটকে থাকে না।</span></div>
+      <div><b>মাসিক ভাড়া নেই</b><span>একবার কিনলেই চলে। ছোট অফিস ফ্রি hosting আর ফ্রি database-এ শুরু করতে পারে।</span></div>
+      <div><b>কর্মী বদলালেও ফাইল থাকে</b><span>কে কোন student দেখছে, কী কথা হয়েছে, সব timeline-এ লেখা থাকে।</span></div>
+      <div><b>নিরাপদ</b><span>পদ অনুযায়ী অনুমতি, অন্যের student-এর ফোন লুকানো, নতুন ডিভাইসে ইমেইল যাচাই।</span></div>
+      <div><b>বাংলায় ব্যবহার সহজ</b><span>প্রতিটা পাতায় বাংলা নির্দেশিকা, প্রত্যেক পদের জন্য আলাদা গাইড।</span></div>
+      <div><b>দ্রুত আর হালকা</b><span>কোনো ভারী framework নেই। ধীর ইন্টারনেটেও তাড়াতাড়ি খোলে।</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">প্যাকেজ</span><h2>আপনার অফিসের জন্য বেছে নিন</h2></div>
+    <div class="offer-bar">🎉 প্রথম ক্রেতাদের জন্য লঞ্চ অফার — ৭৫% পর্যন্ত ছাড়, সীমিত সময়ের জন্য</div>
+    <div class="pk">
+      <div class="pkg"><h3>Starter</h3><span class="was">৳ ৪,০০০</span><div class="price">৳ ৯৯৯ <small>এককালীন</small></div><span class="off">৭৫% ছাড়</span><span class="muted">শুধু ওয়েবসাইট</span><ul>
+        <li>আপনার নাম, লোগো, রং বসানো</li><li>ফোন, ঠিকানা, সোশ্যাল লিংক</li><li>ইউনিভার্সিটি তালিকা সাজানো</li><li>hosting-এ চালু করে দেওয়া</li><li>৭ দিন সাপোর্ট</li></ul></div>
+      <div class="pkg best"><h3>Business</h3><span class="was">৳ ১৩,৫০০</span><div class="price">৳ ৩,৪৯৯ <small>এককালীন</small></div><span class="off">৭৪% ছাড়</span><span class="muted">ওয়েবসাইট + CRM + Student Portal</span><ul>
+        <li>Starter-এর সব কিছু</li><li>CRM আর database সেটআপ</li><li>সব কর্মীর login তৈরি</li><li>Invoice-এ আপনার লোগো ও ঠিকানা</li><li>১ দিনের অনলাইন ট্রেনিং</li><li>১৫ দিন সাপোর্ট</li></ul></div>
+      <div class="pkg"><h3>Premium</h3><span class="was">৳ ৩২,০০০</span><div class="price">৳ ৮,৯৯৯ <small>এককালীন</small></div><span class="off">৭২% ছাড়</span><span class="muted">সব কিছু, পুরো দায়িত্বে</span><ul>
+        <li>Business-এর সব কিছু</li><li>ডোমেইন ও ইমেইল সেটআপ</li><li>পুরোনো student-এর Excel ডেটা import</li><li>SMS / WhatsApp আর ইমেইল যাচাই চালু</li><li>অফিসে ট্রেনিং</li><li>৩০ দিন সাপোর্ট</li></ul></div>
+    </div>
+    <p class="note">মাসিক মেইনটেন্যান্স (নতুন ফিচার, আপডেট, ব্যাকআপ দেখা): ৳ ৫০০/মাস থেকে। ডোমেইন আর সার্ভারের খরচ (যদি লাগে) আলাদা।</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">নিশ্চিন্তে চালান</span><h2>চালানো সহজ, খরচ কম</h2></div>
+    <div class="tech"><span>আপনার নিজের ডোমেইনে চলে</span><span>মাসিক সার্ভার খরচ প্রায় শূন্য</span><span>সব ডেটা আপনার নিজের অ্যাকাউন্টে</span><span>কর্মী অনুযায়ী আলাদা অনুমতি</span><span>মোবাইল আর কম্পিউটার — দুটোতেই চলে</span><span>Excel ও PDF রিপোর্ট</span><span>A4 Invoice প্রিন্ট</span></div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2>লাইভ ডেমো দেখতে চান?</h2><p>ফোন বা WhatsApp করুন। ১৫ মিনিটে পুরো ওয়েবসাইট আর CRM ঘুরিয়ে দেখাব, আপনার অফিসের কাজের সাথে মিলিয়ে।</p>
+        <div class="cta-btns"><a class="wa" data-c="wa-btn" href="#">💬 WhatsApp-এ মেসেজ দিন</a><a class="dm" href="https://demo.sayeedi.me" target="_blank" rel="noopener">▶ লাইভ ডেমো চালান</a></div>
+        <div class="cta-steps"><span>৫০% অগ্রিম, বাকি চালু হওয়ার পর</span><span>২–৭ দিনে সেটআপ</span><span>বাংলায় ট্রেনিং</span></div></div>
+      <div class="contact">
+        <div class="row" data-c="whatsapp"><span class="ic" style="background:#dcf8e7">💬</span><div><small>WhatsApp</small><b><a></a></b></div></div>
+        <div class="row" data-c="phone"><span class="ic" style="background:var(--ps)">📞</span><div><small>ফোন</small><b><a></a></b></div></div>
+        <div class="row"><span class="ic" style="background:var(--os)">🌐</span><div><small>লাইভ ডেমো — ওয়েবসাইট</small><b><a href="https://demo.sayeedi.me" target="_blank" rel="noopener">demo.sayeedi.me</a></b></div></div>
+        <div class="row"><span class="ic" style="background:var(--os)">📊</span><div><small>লাইভ ডেমো — CRM (ID: admin · পাসওয়ার্ড: 12345678)</small><b><a href="https://demo.sayeedi.me/crm/" target="_blank" rel="noopener">demo.sayeedi.me/crm</a></b></div></div>
+        <div class="row" data-c="facebook"><span class="ic" style="background:#e3ebfb">📘</span><div><small>Facebook</small><b><a target="_blank" rel="noopener"></a></b></div></div>
+        <div class="row" data-c="email"><span class="ic" style="background:#f1eefb">✉️</span><div><small>ইমেইল</small><b><a></a></b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>তৈরি ও বিক্রয়: <b>sayeedi.me</b> · ডেমোর "NovaPath" নামটা উদাহরণ মাত্র — কেনার পর সব জায়গায় আপনার এজেন্সির নাম ও লোগো বসবে।</footer>
+<script>
+/* ✏️ নিজের যোগাযোগ এখানে বসান। খালি ("") রাখলে সেই লাইন পাতায় দেখাবে না। */
+const CONTACT = {
+  whatsapp: "",   // দেশের কোডসহ, যেমন "8801712345678"
+  phone:    "",   // যেমন "01712-345678"
+  facebook: "",   // যেমন "https://facebook.com/sayeedi.me"
+  email:    ""    // যেমন "hello@sayeedi.me"
+};
+(function () {
+  const wa = CONTACT.whatsapp.replace(/\D/g, ""), msg = encodeURIComponent("আসসালামু আলাইকুম, আমি ওয়েবসাইট + CRM-এর ব্যাপারে জানতে চাই।");
+  const set = (k, text, href) => { const r = document.querySelector('[data-c="' + k + '"]'); if (!r) return;
+    if (!text) { r.remove(); return; } const a = r.querySelector("a"); a.textContent = text; a.href = href; };
+  set("whatsapp", wa && "+" + wa, "https://wa.me/" + wa + "?text=" + msg);
+  set("phone", CONTACT.phone, "tel:" + CONTACT.phone.replace(/[^\d+]/g, ""));
+  set("facebook", CONTACT.facebook && CONTACT.facebook.replace(/^https?:\/\/(www\.)?/, ""), CONTACT.facebook);
+  set("email", CONTACT.email, "mailto:" + CONTACT.email);
+  const b = document.querySelector('[data-c="wa-btn"]');
+  if (wa) { b.href = "https://wa.me/" + wa + "?text=" + msg; b.target = "_blank"; b.rel = "noopener"; } else b.remove();
+})();
+</script>
+</body>
+</html>
