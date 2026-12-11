@@ -4,56 +4,125 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sayeedi.me — Study Abroad Agency Website + CRM</title>
-<meta name="description" content="স্টাডি অ্যাব্রড আর IELTS এজেন্সির জন্য রেডিমেড ওয়েবসাইট + অফিসের CRM + Student Portal। লঞ্চ অফার ৳৯৯৯ থেকে। লাইভ ডেমো: demo.sayeedi.me">
+<meta name="description" content="স্টাডি অ্যাব্রড আর IELTS এজেন্সির জন্য রেডিমেড ওয়েবসাইট + অফিসের CRM + Student Portal। পুরো প্যাকেজ ৳৩,৪৯৯, শুধু ওয়েবসাইট ৳৯৯৯। লাইভ ডেমো: demo.sayeedi.me">
 <link rel="canonical" href="https://sayeedi.me/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#072f2c">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sayeedi.me/">
 <meta property="og:site_name" content="sayeedi.me">
-<meta property="og:title" content="রেডিমেড ওয়েবসাইট + অফিসের CRM — sayeedi.me">
-<meta property="og:description" content="Lead, follow-up, ভিসা, EMGS, IELTS আর টাকার হিসাব এক জায়গায়। লঞ্চ অফার ৳৯৯৯ থেকে, লাইভ ডেমো নিজে চালিয়ে দেখুন।">
+<meta property="og:title" content="ওয়েবসাইট + CRM + Student Portal ৳৩,৪৯৯ — sayeedi.me">
+<meta property="og:description" content="Lead, follow-up, ভিসা, EMGS, IELTS আর টাকার হিসাব এক জায়গায়। মাসিক ভাড়া নেই। লাইভ ডেমো নিজে চালিয়ে দেখুন।">
 <meta property="og:image" content="https://sayeedi.me/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+
+<!-- Meta Pixel: ভিজিটর, WhatsApp ক্লিক আর অর্ডার গোনা হয় (Events Manager → Sami New pixel) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1810172399581546');
+fbq('track','PageView');
+document.documentElement.className+=' js';
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1810172399581546&ev=PageView&noscript=1"></noscript>
+
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Regular.ttf") format("truetype");font-weight:400}
-@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Bold.ttf") format("truetype");font-weight:700 800}
-:root{--p:#0f6e68;--p2:#13897f;--ps:#e5f4f2;--o:#ef7d32;--os:#fdeee2;--ink:#12201f;--ink2:#3c4c4b;--mut:#667877;--bg:#f4f9f8;--line:#d8e7e4;--dark:#072f2c}
+@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Li Ador Noirrit";src:url("brochure-assets/LiAdorNoirrit-Bold.ttf") format("truetype");font-weight:700 800;font-display:swap}
+:root{--p:#0f6e68;--p2:#13897f;--ps:#e5f4f2;--o:#ef7d32;--os:#fdeee2;--ink:#12201f;--ink2:#3c4c4b;--mut:#667877;--bg:#f4f9f8;--line:#d8e7e4;--dark:#072f2c;--wa:#25d366;--red:#d93a3a}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;font-family:"Plus Jakarta Sans","Li Ador Noirrit",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 h1,h2,h3{line-height:1.2;margin:0 0 .4em;letter-spacing:-.01em}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--o)}
 .kicker::before{content:"";width:22px;height:2px;background:var(--o)}
 
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:.85em 1.4em;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn-o{background:var(--o);color:#3a1a04;box-shadow:0 10px 24px -10px rgba(239,125,50,.8)}
+.btn-w{background:#fff;color:var(--p)}
+.btn-wa{background:var(--wa);color:#06301a;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn-p{background:var(--p);color:#fff}
+.btn-block{width:100%}
+
+/* announcement */
+.ann{background:#0b1f1d;color:#fff;font-size:.9rem;text-align:center;padding:8px 14px}
+.ann b{color:#ffc9a3}.ann a{color:#7ff0ae;font-weight:700;text-decoration:none;margin-left:6px;white-space:nowrap}
+
+/* sticky nav (desktop) */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(7,47,44,.94);backdrop-filter:blur(8px);color:#fff;transform:translateY(-100%);transition:transform .3s ease;box-shadow:0 8px 24px -12px rgba(0,0,0,.5)}
+.nav.show{transform:none}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.nav .links{display:flex;gap:18px;font-size:.92rem}.nav .links a{text-decoration:none;opacity:.85}.nav .links a:hover{opacity:1;color:#ffc9a3}
+.nav .act{display:flex;gap:10px}.nav .btn{padding:.55em 1.1em;font-size:.92rem}
+
 /* hero */
-.hero{background:radial-gradient(900px 420px at 90% -10%,rgba(239,125,50,.28),transparent 60%),linear-gradient(140deg,#072f2c 0%,#0c5550 60%,#0f6e68 100%);color:#fff;padding:34px 0 0;overflow:hidden}
+.hero{background:radial-gradient(900px 420px at 90% -10%,rgba(239,125,50,.28),transparent 60%),linear-gradient(140deg,#072f2c 0%,#0c5550 60%,#0f6e68 100%);color:#fff;padding:30px 0 0;overflow:hidden;position:relative}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px}.brand img{width:58px}.brand b{font-size:1.2rem;display:block}.brand small{opacity:.75;font-size:.8rem;letter-spacing:.14em}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand b{font-size:1.2rem;display:block}.brand small{opacity:.75;font-size:.8rem;letter-spacing:.14em}
+.brand .mk{width:52px;height:52px;border-radius:15px;background:#0e1116;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.brand .mk svg{width:38px;height:38px}
+.brand b em{font-style:normal;color:#ffb27a}
 .tag{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:.85rem;background:rgba(255,255,255,.08)}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:48px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:44px 0 0}
 .hero h1{font-size:2.9rem;font-weight:800;color:#fff}.hero h1 span{color:#ffc9a3}
-.hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.85);max-width:520px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.rot{display:inline-block;color:#7ff0ae;border-bottom:3px solid rgba(127,240,174,.5);min-width:4ch;transition:opacity .35s ease,transform .35s ease}
+.rot.out{opacity:0;transform:translateY(-8px)}
+.hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.86);max-width:540px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
 .pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 13px;font-size:.88rem}
-.btns{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:40px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:.85em 1.4em;border-radius:999px;font-weight:700;text-decoration:none}
-.btn-o{background:var(--o);color:#3a1a04}.btn-w{background:#fff;color:var(--p)}
-.shot-hero{border-radius:16px 16px 0 0;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border:6px solid rgba(255,255,255,.12);border-bottom:0;align-self:end}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-price{margin:18px 0 40px;font-size:.95rem;color:rgba(255,255,255,.85)}
+.hero-price s{opacity:.7}.hero-price b{color:#ffc9a3;font-size:1.15rem}
+.hero-shot{position:relative;align-self:end}
+.shot-hero{border-radius:16px 16px 0 0;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border:6px solid rgba(255,255,255,.12);border-bottom:0}
+.float{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;font-size:.86rem;font-weight:600;box-shadow:0 18px 40px -14px rgba(0,0,0,.55);display:flex;align-items:center;gap:10px;animation:bob 5s ease-in-out infinite}
+.float i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:1rem}
+.float small{display:block;color:var(--mut);font-weight:500;font-size:.76rem}
+.f1{top:12%;left:-34px}.f1 i{background:#dcf8e7}
+.f2{top:46%;right:-14px;animation-delay:-1.6s}.f2 i{background:var(--os)}
+.f3{bottom:10%;left:-20px;animation-delay:-3.2s}.f3 i{background:var(--ps)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 
 /* stats */
-.stats{padding:26px 0;background:#fff;border-bottom:1px solid var(--line)}.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stats{padding:24px 0;background:#fff;border-bottom:1px solid var(--line)}.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .stat b{display:block;font-size:1.9rem;color:var(--p);font-weight:800}.stat span{color:var(--mut);font-size:.92rem}
 
 section{padding:64px 0}
 .sec-h{max-width:720px;margin-bottom:28px}.sec-h h2{font-size:2rem}.sec-h p{color:var(--ink2);font-size:1.05rem}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* pains */
+.pains{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .2s ease,box-shadow .2s ease}
+.pain:hover{transform:translateY(-4px);box-shadow:0 18px 36px -22px rgba(10,35,35,.45)}
+.pain .bad{color:var(--red);font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.pain .bad::before{content:"✕";flex:0 0 22px;height:22px;border-radius:50%;background:#fde3e3;display:grid;place-items:center;font-size:.75rem}
+.pain .good{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);color:var(--p);font-weight:600;font-size:.94rem;display:flex;gap:8px;align-items:flex-start}
+.pain .good::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--ps);display:grid;place-items:center;font-size:.8rem;font-weight:800}
+
+/* video */
+.vid{display:grid;grid-template-columns:380px 1fr;gap:44px;align-items:center}
+.vbox{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(7,47,44,.7);background:#072f2c;aspect-ratio:4/5}
+.vbox video{width:100%;height:100%;object-fit:cover}
+.vbox .snd{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:999px;padding:8px 14px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+.ticks{list-style:none;padding:0;margin:0 0 24px}
+.ticks li{padding:8px 0 8px 32px;position:relative;font-size:1.02rem;color:var(--ink2);border-bottom:1px dashed var(--line)}
+.ticks li::before{content:"✓";position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ps);color:var(--p);display:grid;place-items:center;font-weight:800;font-size:.8rem}
 
 /* three parts */
 .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.part{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 1px 2px rgba(10,35,35,.04),0 10px 30px -18px rgba(10,35,35,.25)}
+.part{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 1px 2px rgba(10,35,35,.04),0 10px 30px -18px rgba(10,35,35,.25);transition:transform .2s ease}
+.part:hover{transform:translateY(-4px)}
 .part .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--ps);color:var(--p);font-size:1.4rem;margin-bottom:12px}
 .part:nth-child(2) .ic{background:var(--os);color:var(--o)}
 .part h3{font-size:1.25rem}
@@ -64,7 +133,8 @@ section{padding:64px 0}
 
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.fig{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fig{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0;transition:transform .2s ease,box-shadow .2s ease}
+.fig:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(10,35,35,.5)}
 .fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .fig figcaption{padding:12px 16px;font-weight:600;font-size:.95rem}
 .fig figcaption small{display:block;color:var(--mut);font-weight:400}
@@ -72,7 +142,6 @@ section{padding:64px 0}
 .fig.mobile .stage{display:grid;place-items:center;padding:22px 0;background:radial-gradient(160px 160px at 70% 80%,rgba(239,125,50,.22),transparent 70%),linear-gradient(160deg,var(--ps),#cfe9e5);border-right:1px solid var(--line)}
 .phone-mock{position:relative;width:158px;padding:7px;border-radius:30px;background:#12191e;box-shadow:0 22px 40px -18px rgba(7,47,44,.65),inset 0 0 0 1.5px #2c363d}
 .phone-mock::before{content:"";position:absolute;top:13px;left:50%;transform:translateX(-50%);width:46px;height:13px;border-radius:10px;background:#12191e;z-index:2}
-.phone-mock::after{content:"";position:absolute;right:-3px;top:78px;width:3px;height:34px;border-radius:0 3px 3px 0;background:#2c363d}
 .phone-mock img{width:100%;aspect-ratio:375/812;object-fit:cover;object-position:top;border-radius:23px;display:block}
 .fig.mobile figcaption{align-self:center;padding:18px 20px}
 .fig.mobile ul{list-style:none;padding:0;margin:10px 0 0;font-size:.88rem;font-weight:500;color:var(--ink2)}
@@ -84,33 +153,49 @@ section{padding:64px 0}
 .why b{display:block;font-size:1.05rem;margin-bottom:4px;color:var(--dark)}
 .why span{color:var(--ink2);font-size:.94rem}
 
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;position:relative}
+.step::before{counter-increment:s;content:counter(s,bengali);width:44px;height:44px;border-radius:50%;background:var(--o);color:#3a1a04;font-weight:800;font-size:1.2rem;display:grid;place-items:center;margin-bottom:12px}
+.step h3{font-size:1.15rem}.step p{margin:0;color:var(--ink2);font-size:.95rem}
+
 /* packages */
 .pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.pkg{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.pkg{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;transition:transform .2s ease}
+.pkg:hover{transform:translateY(-4px)}
 .pkg.best{border-color:var(--p);box-shadow:0 24px 50px -24px rgba(15,110,104,.55);position:relative}
 .pkg.best::before{content:"সবচেয়ে জনপ্রিয়";position:absolute;top:-13px;left:24px;background:var(--o);color:#3a1a04;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px}
-.pkg h3{font-size:1.2rem;margin:0}.pkg .price{font-size:1.8rem;font-weight:800;color:var(--p);margin:10px 0 2px}
+.pkg h3{font-size:1.2rem;margin:0}
+.pkg .was{display:block;color:var(--mut);font-size:1rem;font-weight:600;text-decoration:line-through;text-decoration-color:var(--red);margin-top:10px}
+.pkg .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:1.8rem;font-weight:800;color:var(--p);margin:2px 0 2px}
 .pkg .price small{font-size:.9rem;color:var(--mut);font-weight:500}
-.pkg .was{display:block;color:var(--mut);font-size:1rem;font-weight:600;text-decoration:line-through;text-decoration-color:#d9534f;margin-top:10px}
-.pkg .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
-.pkg .off{display:inline-block;align-self:flex-start;background:#d93a3a;color:#fff;font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:6px}
-.offer-bar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--os);border:1px dashed #f3a571;color:#8a3d0d;border-radius:14px;padding:10px 16px;font-weight:700;margin:0 0 22px;text-align:center}
-.brand .mk{width:52px;height:52px;border-radius:15px;background:#0e1116;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
-.brand .mk svg{width:38px;height:38px}
-.brand b em{font-style:normal;color:#ffb27a}
-.pkg ul{list-style:none;padding:0;margin:14px 0 0;flex:1}
+.pkg .off{display:inline-block;align-self:flex-start;background:var(--red);color:#fff;font-size:.8rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.pkg .what{font-weight:700;color:var(--dark)}
+.pkg ul{list-style:none;padding:0;margin:14px 0 18px;flex:1}
 .pkg li{padding:5px 0 5px 24px;position:relative;font-size:.93rem;color:var(--ink2)}
 .pkg li::before{content:"✓";position:absolute;left:0;color:var(--o);font-weight:800}
+.pkg .ask{display:block;text-align:center;margin-top:10px;font-size:.9rem;font-weight:600;color:#128c4a;text-decoration:none}
+.pkg .ask:hover{text-decoration:underline}
+.offer-bar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--os);border:1px dashed #f3a571;color:#8a3d0d;border-radius:14px;padding:10px 16px;font-weight:700;margin:0 0 22px;text-align:center}
 .note{color:var(--mut);font-size:.88rem;margin-top:14px}
 
-/* tech + contact */
+/* tech */
 .tech{display:flex;flex-wrap:wrap;gap:10px}
 .tech span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:600;font-size:.93rem}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:700;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--o);transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 20px 16px;color:var(--ink2)}
+
+/* contact */
 .cta{background:linear-gradient(140deg,#072f2c,#0f6e68);color:#fff;border-radius:26px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
 .cta h2{color:#fff;font-size:1.9rem}.cta p{color:rgba(255,255,255,.85)}
-.cta-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.cta-btns a{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.98rem}
-.cta-btns .wa{background:#25d366;color:#06301a}.cta-btns .dm{background:var(--o);color:#3a1a04}
+.cta .btns{margin-top:20px}
 .cta-steps{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:.88rem;color:rgba(255,255,255,.8)}
 .cta-steps span::before{content:"✓ ";color:#ffc9a3;font-weight:800}
 .contact{background:#fff;color:var(--ink);border-radius:20px;padding:8px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45)}
@@ -120,123 +205,253 @@ section{padding:64px 0}
 .contact .row b{display:block;font-size:1.02rem;font-weight:700;color:var(--ink)}
 .contact .row b a{color:inherit;text-decoration:none}.contact .row b a:hover{color:var(--o)}
 footer{text-align:center;color:var(--mut);font-size:.85rem;padding:26px 0 40px}
+footer a{color:var(--p)}
 
-@media (max-width:860px){.hero-grid,.parts,.gal,.why,.pk,.cta{grid-template-columns:1fr}.stats-in{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:2.2rem}.fig.mobile{grid-template-columns:180px 1fr}.phone-mock{width:130px}}
+/* floating whatsapp + mobile bar */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);text-decoration:none}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite;z-index:-1}
+.wa-float svg{width:32px;height:32px}
+.wa-float .tip{position:absolute;right:72px;white-space:nowrap;background:#fff;color:var(--ink);font-weight:700;font-size:.88rem;padding:8px 12px;border-radius:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}
+@keyframes ping{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.7);opacity:0}}
+.mbar{display:none}
+
+/* order modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(5,20,19,.6);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.mbox{background:#fff;border-radius:22px;max-width:460px;width:100%;max-height:92vh;overflow:auto;padding:26px;position:relative;animation:pop .25s ease}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.mbox h3{font-size:1.35rem;margin-bottom:4px}.mbox .sub{color:var(--mut);font-size:.92rem;margin:0 0 16px}
+.mx{position:absolute;top:12px;right:14px;border:0;background:var(--bg);width:34px;height:34px;border-radius:50%;font-size:1.2rem;cursor:pointer}
+.fld{margin-bottom:12px}.fld label{display:block;font-weight:600;font-size:.9rem;margin-bottom:4px}
+.fld input,.fld select,.fld textarea{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:.98rem;background:#fff}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--p)}
+.fld .err{color:var(--red);font-size:.8rem;display:none}.fld.bad .err{display:block}.fld.bad input{border-color:var(--red)}
+.sum{background:var(--ps);border-radius:12px;padding:10px 14px;font-size:.92rem;margin-bottom:14px;display:flex;justify-content:space-between;gap:10px}
+.sum b{color:var(--p)}
+.done{text-align:center;display:none}.done .big{font-size:2.6rem}
+.mbox.ok form{display:none}.mbox.ok .done{display:block}
+.small{font-size:.8rem;color:var(--mut);margin-top:10px;text-align:center}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.float,.wa-float::before{animation:none}}
+
+@media (max-width:860px){
+  .hero-grid,.parts,.gal,.why,.pk,.cta,.vid,.steps,.pains{grid-template-columns:1fr}
+  .pains{grid-template-columns:1fr 1fr}
+  .stats-in{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:2.1rem}.tag{display:none}
+  .fig.mobile{grid-template-columns:150px 1fr}.phone-mock{width:120px}
+  .vid .vbox{max-width:380px;margin:0 auto}
+  .f1{left:6px}.f2{right:6px}.f3{display:none}
+  .nav{display:none}
+  .wa-float{bottom:86px;right:16px;width:54px;height:54px}.wa-float .tip{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -14px rgba(0,0,0,.35)}
+  .mbar .btn{padding:.8em .6em}
+  body{padding-bottom:76px}
+  .cta{padding:28px 22px}
+  section{padding:48px 0}
+}
+@media (max-width:520px){.pains{grid-template-columns:1fr}.wrap{padding:0 18px}.hero h1{font-size:1.85rem}}
 @media print{
   @page{size:A4;margin:10mm}
-  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:12px}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:12px;padding:0}
   section{padding:26px 0;break-inside:avoid}.wrap{padding:0 6px}
-  .hero h1{font-size:2.1rem}.gal{gap:12px}.fig,.part,.pkg{break-inside:avoid}
-  .btns{display:none}
+  .btns,.nav,.wa-float,.mbar,.modal,.ann,.vid{display:none}
+  .js .rv{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
 
-<header class="hero">
+<div class="ann">🎉 লঞ্চ অফার: <b>ওয়েবসাইট + CRM + Student Portal ৳৩,৪৯৯</b> (আগে ৳১৩,৫০০) · শুধু ওয়েবসাইট ৳৯৯৯ <a data-wa="আসসালামু আলাইকুম, লঞ্চ অফারটা নিয়ে জানতে চাই।" data-t="announce" href="#contact">WhatsApp করুন →</a></div>
+
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top"><span class="mk" style="width:40px;height:40px;border-radius:12px"><svg viewBox="0 0 100 100" aria-hidden="true" style="width:28px;height:28px"><path d="M66 33C62 27.5 56 25 49 25C39.5 25 33 30.5 33 38C33 46.5 40.5 48.5 50 50.5C60 52.5 67 55.5 67 63.5C67 71 60 76 50.5 76C42 76 36 72.5 33 66.5" fill="none" stroke="#fff" stroke-width="9.5" stroke-linecap="round"/><circle cx="77" cy="73" r="6.5" fill="#f07c2c"/></svg></span><b>sayeedi<em>.me</em></b></a>
+  <div class="links"><a href="#features">কী পাচ্ছেন</a><a href="#video">ভিডিও</a><a href="#packages">প্যাকেজ</a><a href="#faq">প্রশ্ন</a></div>
+  <div class="act"><a class="btn btn-wa" data-wa="" data-t="nav" href="#contact">💬 WhatsApp</a><button class="btn btn-o" data-order="business" data-t="nav">অর্ডার করুন</button></div>
+</div></nav>
+
+<header class="hero" id="top">
   <div class="wrap">
     <div class="top">
-      <div class="brand"><span class="mk"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M66 33C62 27.5 56 25 49 25C39.5 25 33 30.5 33 38C33 46.5 40.5 48.5 50 50.5C60 52.5 67 55.5 67 63.5C67 71 60 76 50.5 76C42 76 36 72.5 33 66.5" fill="none" stroke="#fff" stroke-width="9.5" stroke-linecap="round"/><circle cx="77" cy="73" r="6.5" fill="#f07c2c"/></svg></span><div><b>sayeedi<em>.me</em></b><small>WEBSITE + CRM</small></div></div>
+      <a class="brand" href="#top"><span class="mk"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M66 33C62 27.5 56 25 49 25C39.5 25 33 30.5 33 38C33 46.5 40.5 48.5 50 50.5C60 52.5 67 55.5 67 63.5C67 71 60 76 50.5 76C42 76 36 72.5 33 66.5" fill="none" stroke="#fff" stroke-width="9.5" stroke-linecap="round"/><circle cx="77" cy="73" r="6.5" fill="#f07c2c"/></svg></span><div><b>sayeedi<em>.me</em></b><small>WEBSITE + CRM</small></div></a>
       <span class="tag">বাংলা + English · মোবাইল-ফ্রেন্ডলি</span>
     </div>
     <div class="hero-grid">
       <div>
-        <span class="kicker" style="color:#ffc9a3">স্টাডি অ্যাব্রড এজেন্সির জন্য</span>
+        <span class="kicker" style="color:#ffc9a3">স্টাডি অ্যাব্রড আর IELTS এজেন্সির জন্য</span>
         <h1>রেডিমেড ওয়েবসাইট <span>+ অফিসের CRM</span></h1>
-        <p class="lead">ওয়েবসাইট থেকে lead আসে সরাসরি CRM-এ, সাথে আপনার Google Sheet-এও জমা হয়। counsellor follow-up করেন, ফাইল, ভিসা, EMGS, IELTS ক্লাস আর টাকার হিসাব এক জায়গায়। student নিজের পোর্টালে সব দেখে।</p>
-        <div class="pills"><span class="pill">৪০+ মালয়েশিয়ান ইউনিভার্সিটি</span><span class="pill">সব lead Google Sheet-এ</span><span class="pill">লাইভ চ্যাট</span><span class="pill">Invoice প্রিন্ট</span><span class="pill">Student Portal</span><span class="pill">৯+ স্টাফ রোল</span></div>
-        <div class="btns"><a class="btn btn-o" href="#packages">প্যাকেজ দেখুন →</a><a class="btn btn-w" href="https://demo.sayeedi.me" target="_blank" rel="noopener">লাইভ ডেমো দেখুন</a></div>
+        <p class="lead">সব এক জায়গায়: <span class="rot" id="rot">lead</span>। ওয়েবসাইটে কেউ নাম-নাম্বার দিলেই সেটা সরাসরি আপনার CRM আর Google Sheet-এ চলে আসে। counsellor follow-up করেন, স্টুডেন্ট নিজের পোর্টালে সব দেখে।</p>
+        <div class="pills"><span class="pill">৪০+ মালয়েশিয়ান ইউনিভার্সিটি</span><span class="pill">সব lead Google Sheet-এ</span><span class="pill">লাইভ চ্যাট</span><span class="pill">Invoice প্রিন্ট</span><span class="pill">Student Portal</span></div>
+        <div class="btns">
+          <a class="btn btn-wa" data-wa="" data-t="hero" href="#contact">💬 WhatsApp করুন</a>
+          <button class="btn btn-o" data-order="business" data-t="hero">🛒 অর্ডার করুন</button>
+          <a class="btn btn-ghost" href="https://demo.sayeedi.me" target="_blank" rel="noopener" data-t="hero">▶ লাইভ ডেমো</a>
+        </div>
+        <p class="hero-price">পুরো প্যাকেজ <s>৳১৩,৫০০</s> <b>৳৩,৪৯৯</b> এককালীন · মাসিক ভাড়া নেই</p>
       </div>
-      <img class="shot-hero" src="screenshots/01-home-desktop.jpg" alt="Website home page">
+      <div class="hero-shot">
+        <img class="shot-hero" src="screenshots/01-home-desktop.jpg" alt="ডেমো ওয়েবসাইটের হোম পেজ" width="1440" height="900">
+        <div class="float f1"><i>💬</i><div>নতুন lead: ফারহানা<small>ওয়েবসাইট থেকে · এইমাত্র</small></div></div>
+        <div class="float f2"><i>⏰</i><div>আজকের follow-up: ৫<small>CRM মনে করিয়ে দিচ্ছে</small></div></div>
+        <div class="float f3"><i>✅</i><div>ভিসা approved<small>স্টুডেন্ট পোর্টালে আপডেট</small></div></div>
+      </div>
     </div>
   </div>
 </header>
 
 <div class="stats"><div class="wrap stats-in">
-  <div class="stat"><b>৩-ইন-১</b><span>Website · CRM · Student portal</span></div>
-  <div class="stat"><b>৪০+</b><span>ইউনিভার্সিটি, ফি আর EMGS সহ</span></div>
-  <div class="stat"><b>১৫+</b><span>CRM-এর আলাদা পাতা</span></div>
-  <div class="stat"><b>০ টাকা</b><span>মাসিক সফটওয়্যার ভাড়া</span></div>
+  <div class="stat rv"><b>৩-ইন-১</b><span>Website · CRM · Student portal</span></div>
+  <div class="stat rv"><b data-count="40" data-suf="+">৪০+</b><span>ইউনিভার্সিটি, ফি আর EMGS সহ</span></div>
+  <div class="stat rv"><b data-count="15" data-suf="+">১৫+</b><span>CRM-এর আলাদা পাতা</span></div>
+  <div class="stat rv"><b>০ টাকা</b><span>মাসিক সফটওয়্যার ভাড়া</span></div>
 </div></div>
 
 <section>
   <div class="wrap">
-    <div class="sec-h"><span class="kicker">কী কী পাচ্ছেন</span><h2>একটা প্যাকেজে পুরো অফিস</h2><p>আলাদা আলাদা সফটওয়্যার কিনতে হবে না। ওয়েবসাইট, অফিসের কাজ আর স্টুডেন্টের আপডেট এক জায়গায় জোড়া।</p></div>
+    <div class="sec-h center rv"><span class="kicker">সমস্যা চিনে নিন</span><h2>এই সমস্যাগুলো কি আপনার অফিসেও?</h2><p>প্রতিটা হারানো মেসেজ মানে একটা হারানো স্টুডেন্ট, আর একটা হারানো ফাইল ফি।</p></div>
+    <div class="pains">
+      <div class="pain rv"><div class="bad">স্টুডেন্টের নাম্বার খাতায় বা ফোনে হারিয়ে যায়</div><div class="good">ওয়েবসাইটের প্রতিটা lead নিজে থেকেই CRM আর Google Sheet-এ জমা হয়</div></div>
+      <div class="pain rv"><div class="bad">কাকে কবে ফোন দিতে হবে মনে থাকে না</div><div class="good">follow-up মিস হলেই CRM-এ লাল অ্যালার্ট আর রিমাইন্ডার</div></div>
+      <div class="pain rv"><div class="bad">কে কত টাকা দিল, কত বাকি, মেলে না</div><div class="good">Invoice, payment, receipt আর বাকি টাকা এক পাতায়</div></div>
+      <div class="pain rv"><div class="bad">স্টুডেন্ট বারবার ফোন করে "আমার ফাইলের কী খবর?"</div><div class="good">Student Portal-এ সে নিজেই আবেদন আর ভিসার অবস্থা দেখে</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="video">
+  <div class="wrap vid">
+    <div class="vbox rv">
+      <video id="vid" muted loop playsinline preload="none" poster="media/demo-poster.jpg" data-src="media/demo-27s.mp4"></video>
+      <button class="snd" id="snd" type="button">🔊 সাউন্ড চালু</button>
+    </div>
+    <div class="rv">
+      <span class="kicker">৩০ সেকেন্ডে দেখুন</span>
+      <h2 style="font-size:2rem">একটা প্যাকেজে পুরো অফিস চলে</h2>
+      <ul class="ticks">
+        <li>ওয়েবসাইট থেকে lead সরাসরি CRM-এ</li>
+        <li>counsellor-রা follow-up করেন, কিছুই মিস হয় না</li>
+        <li>ভিসা, EMGS, IELTS ক্লাস আর invoice এক জায়গায়</li>
+        <li>আপনার নাম, লোগো আর রঙে সাজানো, আপনার নিজের ডোমেইনে</li>
+      </ul>
+      <div class="btns"><button class="btn btn-o" data-order="business" data-t="video">🛒 অর্ডার করুন</button><a class="btn btn-wa" data-wa="আসসালামু আলাইকুম, ভিডিওটা দেখলাম। ডেমো দেখতে চাই।" data-t="video" href="#contact">💬 ডেমো চাই</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="kicker">কী কী পাচ্ছেন</span><h2>একটা প্যাকেজে পুরো অফিস</h2><p>আলাদা আলাদা সফটওয়্যার কিনতে হবে না। ওয়েবসাইট, অফিসের কাজ আর স্টুডেন্টের আপডেট এক জায়গায় জোড়া।</p></div>
     <div class="parts">
-      <div class="part"><div class="ic">🌐</div><h3>ওয়েবসাইট</h3><ul>
+      <div class="part rv"><div class="ic">🌐</div><h3>ওয়েবসাইট</h3><ul>
         <li>বাংলা + English, এক ক্লিকে ভাষা বদল</li><li>ইউনিভার্সিটি ক্যাটালগ: QS র‍্যাংক, প্রোগ্রাম, ফি</li><li>ফ্রি Eligibility চেক আর বিষয় বাছাইয়ের কুইজ</li><li>অফিস ভিজিট বুকিং (ক্যালেন্ডার)</li><li>Lead popup আর লাইভ চ্যাট বট</li><li>সব lead নিজে থেকেই Google Sheet-এ জমা হয়</li><li>অফার ব্যানার, countdown সহ</li><li>ফোন, সোশ্যাল, অফার: এক ফাইলে বদলানো যায়</li></ul></div>
-      <div class="part"><div class="ic">📊</div><h3>অফিসের CRM</h3><ul>
+      <div class="part rv"><div class="ic">📊</div><h3>অফিসের CRM</h3><ul>
         <li>Students &amp; Leads, ডুপ্লিকেট ধরা, Excel import</li><li>Applications, Visa, Documents, EMGS %</li><li>IELTS সেন্টার: batch, attendance, mock</li><li>Invoice, payment, receipt, খরচ (BDT ↔ RM)</li><li>Missed follow-up alert, task, reminder</li><li>রোল অনুযায়ী অনুমতি, বেতন ও কমিশন</li><li>প্রত্যেক পদের জন্য বাংলা গাইড</li></ul></div>
-      <div class="part"><div class="ic">🎓</div><h3>Student Portal</h3><ul>
+      <div class="part rv"><div class="ic">🎓</div><h3>Student Portal</h3><ul>
         <li>Student ID + PIN দিয়ে লগইন</li><li>ফাইলের status আর যাত্রাপথ</li><li>আবেদন, ভিসার তারিখ, EMGS %</li><li>বাকি কাগজ আর বাকি টাকা</li><li>নিজে ডকুমেন্ট আপলোড</li><li>IELTS ক্লাস, Zoom লিংক, রেজাল্ট</li><li>counsellor-এর নাম, ছবি, নাম্বার</li></ul></div>
     </div>
   </div>
 </section>
 
-<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section class="white">
   <div class="wrap">
-    <div class="sec-h"><span class="kicker">স্ক্রিনশট</span><h2>দেখতে কেমন</h2><p>সব ছবি আসল ডেমো থেকে নেওয়া। নাম, লোগো আর রং আপনার এজেন্সির মতো করে দেওয়া হবে।</p></div>
+    <div class="sec-h rv"><span class="kicker">স্ক্রিনশট</span><h2>দেখতে কেমন</h2><p>সব ছবি আসল ডেমো থেকে নেওয়া। নাম, লোগো আর রং আপনার এজেন্সির মতো করে দেওয়া হবে।</p></div>
     <div class="gal">
-      <figure class="fig"><img src="screenshots/03-universities.jpg" alt=""><figcaption>ইউনিভার্সিটি ক্যাটালগ<small>বিষয় অনুযায়ী ফিল্টার, লোগো, র‍্যাংক</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/04-eligibility.jpg" alt=""><figcaption>ফ্রি Eligibility চেক<small>স্টুডেন্ট নিজেই দেখে কোথায় পড়তে পারবে</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/08-crm-dashboard.jpg" alt=""><figcaption>CRM ড্যাশবোর্ড<small>আজকের follow-up, lead, টাকা, ভিসা এক নজরে</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/09-crm-students.jpg" alt=""><figcaption>Students &amp; Leads<small>status, counsellor, দেশ, priority দিয়ে খোঁজা</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/10-crm-finance.jpg" alt=""><figcaption>Finance &amp; Accounts<small>আয়, খরচ, বাকি টাকা, invoice প্রিন্ট</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/12-crm-ielts.jpg" alt=""><figcaption>IELTS সেন্টার<small>batch, উপস্থিতি, mock টেস্টের ফল</small></figcaption></figure>
-      <figure class="fig"><img src="screenshots/07-lead-popup.jpg" alt=""><figcaption>Lead popup<small>ভিজিটরের নাম-নাম্বার সরাসরি CRM-এ</small></figcaption></figure>
-      <figure class="fig mobile"><div class="stage"><div class="phone-mock"><img src="screenshots/11-mobile-home.jpg" alt="মোবাইলে ওয়েবসাইট"></div></div><figcaption>মোবাইলে পুরোপুরি চলে<small>বেশিরভাগ স্টুডেন্ট ফোন থেকে আসে, তাই ফোনের জন্য আলাদা করে সাজানো</small><ul><li>এক হাতে সহজে চালানো যায়</li><li>ফোনেই Eligibility চেক আর অফিস ভিজিট বুকিং</li><li>counsellor-ও ফোন থেকে CRM দেখতে পারেন</li></ul></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/03-universities.jpg" alt="ইউনিভার্সিটি ক্যাটালগ"><figcaption>ইউনিভার্সিটি ক্যাটালগ<small>বিষয় অনুযায়ী ফিল্টার, লোগো, র‍্যাংক</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/04-eligibility.jpg" alt="ফ্রি Eligibility চেক"><figcaption>ফ্রি Eligibility চেক<small>স্টুডেন্ট নিজেই দেখে কোথায় পড়তে পারবে</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/08-crm-dashboard.jpg" alt="CRM ড্যাশবোর্ড"><figcaption>CRM ড্যাশবোর্ড<small>আজকের follow-up, lead, টাকা, ভিসা এক নজরে</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/09-crm-students.jpg" alt="Students and Leads"><figcaption>Students &amp; Leads<small>status, counsellor, দেশ, priority দিয়ে খোঁজা</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/10-crm-finance.jpg" alt="Finance"><figcaption>Finance &amp; Accounts<small>আয়, খরচ, বাকি টাকা, invoice প্রিন্ট</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/12-crm-ielts.jpg" alt="IELTS সেন্টার"><figcaption>IELTS সেন্টার<small>batch, উপস্থিতি, mock টেস্টের ফল</small></figcaption></figure>
+      <figure class="fig rv"><img loading="lazy" src="screenshots/07-lead-popup.jpg" alt="Lead popup"><figcaption>Lead popup<small>ভিজিটরের নাম-নাম্বার সরাসরি CRM-এ</small></figcaption></figure>
+      <figure class="fig mobile rv"><div class="stage"><div class="phone-mock"><img loading="lazy" src="screenshots/11-mobile-home.jpg" alt="মোবাইলে ওয়েবসাইট"></div></div><figcaption>মোবাইলে পুরোপুরি চলে<small>বেশিরভাগ স্টুডেন্ট ফোন থেকে আসে, তাই ফোনের জন্য আলাদা করে সাজানো</small><ul><li>এক হাতে সহজে চালানো যায়</li><li>ফোনেই Eligibility চেক আর অফিস ভিজিট বুকিং</li><li>counsellor-ও ফোন থেকে CRM দেখতে পারেন</li></ul></figcaption></figure>
     </div>
+    <div class="btns rv" style="justify-content:center;margin-top:28px"><a class="btn btn-p" href="https://demo.sayeedi.me" target="_blank" rel="noopener" data-t="gallery">▶ নিজে ডেমো চালিয়ে দেখুন</a></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="sec-h"><span class="kicker">কেন এটা</span><h2>এজেন্সির মালিকরা কেন পছন্দ করেন</h2></div>
+    <div class="sec-h rv"><span class="kicker">কেন এটা</span><h2>এজেন্সির মালিকরা কেন পছন্দ করেন</h2></div>
     <div class="why">
-      <div><b>ডেটা আপনার নিজের</b><span>সব student-এর তথ্য আপনার নিজের database-এ, অন্য কোম্পানির সার্ভারে আটকে থাকে না।</span></div>
-      <div><b>মাসিক ভাড়া নেই</b><span>একবার কিনলেই চলে। ছোট অফিস ফ্রি hosting আর ফ্রি database-এ শুরু করতে পারে।</span></div>
-      <div><b>কর্মী বদলালেও ফাইল থাকে</b><span>কে কোন student দেখছে, কী কথা হয়েছে, সব timeline-এ লেখা থাকে।</span></div>
-      <div><b>নিরাপদ</b><span>পদ অনুযায়ী অনুমতি, অন্যের student-এর ফোন লুকানো, নতুন ডিভাইসে ইমেইল যাচাই।</span></div>
-      <div><b>বাংলায় ব্যবহার সহজ</b><span>প্রতিটা পাতায় বাংলা নির্দেশিকা, প্রত্যেক পদের জন্য আলাদা গাইড।</span></div>
-      <div><b>দ্রুত আর হালকা</b><span>কোনো ভারী framework নেই। ধীর ইন্টারনেটেও তাড়াতাড়ি খোলে।</span></div>
+      <div class="rv"><b>ডেটা আপনার নিজের</b><span>সব student-এর তথ্য আপনার নিজের database-এ, অন্য কোম্পানির সার্ভারে আটকে থাকে না।</span></div>
+      <div class="rv"><b>মাসিক ভাড়া নেই</b><span>একবার কিনলেই চলে। ছোট অফিস ফ্রি hosting আর ফ্রি database-এ শুরু করতে পারে।</span></div>
+      <div class="rv"><b>কর্মী বদলালেও ফাইল থাকে</b><span>কে কোন student দেখছে, কী কথা হয়েছে, সব timeline-এ লেখা থাকে।</span></div>
+      <div class="rv"><b>নিরাপদ</b><span>পদ অনুযায়ী অনুমতি, অন্যের student-এর ফোন লুকানো, নতুন ডিভাইসে ইমেইল যাচাই।</span></div>
+      <div class="rv"><b>বাংলায় ব্যবহার সহজ</b><span>প্রতিটা পাতায় বাংলা নির্দেশিকা, প্রত্যেক পদের জন্য আলাদা গাইড।</span></div>
+      <div class="rv"><b>দ্রুত আর হালকা</b><span>কোনো ভারী framework নেই। ধীর ইন্টারনেটেও তাড়াতাড়ি খোলে।</span></div>
     </div>
   </div>
 </section>
 
-<section id="packages" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section class="white">
   <div class="wrap">
-    <div class="sec-h"><span class="kicker">প্যাকেজ</span><h2>আপনার অফিসের জন্য বেছে নিন</h2></div>
-    <div class="offer-bar">🎉 প্রথম ক্রেতাদের জন্য লঞ্চ অফার — ৭৫% পর্যন্ত ছাড়, সীমিত সময়ের জন্য</div>
+    <div class="sec-h center rv"><span class="kicker">কীভাবে নেবেন</span><h2>৩ ধাপে আপনার অফিসে চালু</h2></div>
+    <div class="steps">
+      <div class="step rv"><h3>অর্ডার বা WhatsApp করুন</h3><p>প্যাকেজ বেছে নিয়ে অর্ডার করুন, বা WhatsApp-এ প্রশ্ন করুন। ১৫ মিনিটে পুরো ডেমো দেখিয়ে দেব।</p></div>
+      <div class="step rv"><h3>২–৭ দিনে সেটআপ</h3><p>৫০% অগ্রিম দিলেই কাজ শুরু। আপনার নাম, লোগো, রং, ফোন আর ইউনিভার্সিটি তালিকা বসিয়ে দিই।</p></div>
+      <div class="step rv"><h3>ট্রেনিং দিয়ে চালু</h3><p>বাংলায় ট্রেনিং দিয়ে আপনার অফিসে চালু করে দিই। বাকি টাকা চালু হওয়ার পর।</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="kicker">প্যাকেজ</span><h2>আপনার অফিসের জন্য বেছে নিন</h2></div>
+    <div class="offer-bar rv">🎉 প্রথম ক্রেতাদের জন্য লঞ্চ অফার: ৭৫% পর্যন্ত ছাড়, সীমিত সময়ের জন্য</div>
     <div class="pk">
-      <div class="pkg"><h3>Starter</h3><span class="was">৳ ৪,০০০</span><div class="price">৳ ৯৯৯ <small>এককালীন</small></div><span class="off">৭৫% ছাড়</span><span class="muted">শুধু ওয়েবসাইট</span><ul>
-        <li>আপনার নাম, লোগো, রং বসানো</li><li>ফোন, ঠিকানা, সোশ্যাল লিংক</li><li>ইউনিভার্সিটি তালিকা সাজানো</li><li>hosting-এ চালু করে দেওয়া</li><li>৭ দিন সাপোর্ট</li></ul></div>
-      <div class="pkg best"><h3>Business</h3><span class="was">৳ ১৩,৫০০</span><div class="price">৳ ৩,৪৯৯ <small>এককালীন</small></div><span class="off">৭৪% ছাড়</span><span class="muted">ওয়েবসাইট + CRM + Student Portal</span><ul>
-        <li>Starter-এর সব কিছু</li><li>CRM আর database সেটআপ</li><li>সব কর্মীর login তৈরি</li><li>Invoice-এ আপনার লোগো ও ঠিকানা</li><li>১ দিনের অনলাইন ট্রেনিং</li><li>১৫ দিন সাপোর্ট</li></ul></div>
-      <div class="pkg"><h3>Premium</h3><span class="was">৳ ৩২,০০০</span><div class="price">৳ ৮,৯৯৯ <small>এককালীন</small></div><span class="off">৭২% ছাড়</span><span class="muted">সব কিছু, পুরো দায়িত্বে</span><ul>
-        <li>Business-এর সব কিছু</li><li>ডোমেইন ও ইমেইল সেটআপ</li><li>পুরোনো student-এর Excel ডেটা import</li><li>SMS / WhatsApp আর ইমেইল যাচাই চালু</li><li>অফিসে ট্রেনিং</li><li>৩০ দিন সাপোর্ট</li></ul></div>
+      <div class="pkg rv"><h3>Starter</h3><span class="was">৳ ৪,০০০</span><div class="price">৳ ৯৯৯ <small>এককালীন</small></div><span class="off">৭৫% ছাড়</span><span class="what">শুধু ওয়েবসাইট</span><ul>
+        <li>আপনার নাম, লোগো, রং বসানো</li><li>ফোন, ঠিকানা, সোশ্যাল লিংক</li><li>ইউনিভার্সিটি তালিকা সাজানো</li><li>hosting-এ চালু করে দেওয়া</li><li>৭ দিন সাপোর্ট</li></ul>
+        <button class="btn btn-p btn-block" data-order="starter" data-t="pkg">অর্ডার করুন</button>
+        <a class="ask" data-wa="আসসালামু আলাইকুম, Starter প্যাকেজ (শুধু ওয়েবসাইট ৳৯৯৯) নিয়ে জানতে চাই।" data-t="pkg-starter" href="#contact">💬 WhatsApp-এ জিজ্ঞেস করুন</a></div>
+      <div class="pkg best rv"><h3>Business</h3><span class="was">৳ ১৩,৫০০</span><div class="price">৳ ৩,৪৯৯ <small>এককালীন</small></div><span class="off">৭৪% ছাড়</span><span class="what">ওয়েবসাইট + CRM + Student Portal</span><ul>
+        <li>Starter-এর সব কিছু</li><li>CRM আর database সেটআপ</li><li>সব কর্মীর login তৈরি</li><li>Invoice-এ আপনার লোগো ও ঠিকানা</li><li>১ দিনের অনলাইন ট্রেনিং</li><li>১৫ দিন সাপোর্ট</li></ul>
+        <button class="btn btn-o btn-block" data-order="business" data-t="pkg">অর্ডার করুন</button>
+        <a class="ask" data-wa="আসসালামু আলাইকুম, Business প্যাকেজ (ওয়েবসাইট + CRM + Student Portal ৳৩,৪৯৯) নিয়ে জানতে চাই।" data-t="pkg-business" href="#contact">💬 WhatsApp-এ জিজ্ঞেস করুন</a></div>
+      <div class="pkg rv"><h3>Premium</h3><span class="was">৳ ৩২,০০০</span><div class="price">৳ ৮,৯৯৯ <small>এককালীন</small></div><span class="off">৭২% ছাড়</span><span class="what">সব কিছু, পুরো দায়িত্বে</span><ul>
+        <li>Business-এর সব কিছু</li><li>ডোমেইন ও ইমেইল সেটআপ</li><li>পুরোনো student-এর Excel ডেটা import</li><li>SMS / WhatsApp আর ইমেইল যাচাই চালু</li><li>অফিসে ট্রেনিং</li><li>৩০ দিন সাপোর্ট</li></ul>
+        <button class="btn btn-p btn-block" data-order="premium" data-t="pkg">অর্ডার করুন</button>
+        <a class="ask" data-wa="আসসালামু আলাইকুম, Premium প্যাকেজ (৳৮,৯৯৯) নিয়ে জানতে চাই।" data-t="pkg-premium" href="#contact">💬 WhatsApp-এ জিজ্ঞেস করুন</a></div>
     </div>
-    <p class="note">মাসিক মেইনটেন্যান্স (নতুন ফিচার, আপডেট, ব্যাকআপ দেখা): ৳ ৫০০/মাস থেকে। ডোমেইন আর সার্ভারের খরচ (যদি লাগে) আলাদা।</p>
+    <p class="note">মাসিক মেইনটেন্যান্স (নতুন ফিচার, আপডেট, ব্যাকআপ দেখা): ৳ ৫০০/মাস থেকে, চাইলে নেবেন। ডোমেইন আর সার্ভারের খরচ (যদি লাগে) আলাদা।</p>
   </div>
 </section>
 
-<section>
+<section class="white">
   <div class="wrap">
-    <div class="sec-h"><span class="kicker">নিশ্চিন্তে চালান</span><h2>চালানো সহজ, খরচ কম</h2></div>
-    <div class="tech"><span>আপনার নিজের ডোমেইনে চলে</span><span>মাসিক সার্ভার খরচ প্রায় শূন্য</span><span>সব ডেটা আপনার নিজের অ্যাকাউন্টে</span><span>কর্মী অনুযায়ী আলাদা অনুমতি</span><span>মোবাইল আর কম্পিউটার — দুটোতেই চলে</span><span>সব lead Google Sheet-এ জমা</span><span>Excel ও PDF রিপোর্ট</span><span>A4 Invoice প্রিন্ট</span></div>
+    <div class="sec-h rv"><span class="kicker">নিশ্চিন্তে চালান</span><h2>চালানো সহজ, খরচ কম</h2></div>
+    <div class="tech rv"><span>আপনার নিজের ডোমেইনে চলে</span><span>মাসিক সার্ভার খরচ প্রায় শূন্য</span><span>সব ডেটা আপনার নিজের অ্যাকাউন্টে</span><span>কর্মী অনুযায়ী আলাদা অনুমতি</span><span>মোবাইল আর কম্পিউটার, দুটোতেই চলে</span><span>সব lead Google Sheet-এ জমা</span><span>Excel ও PDF রিপোর্ট</span><span>A4 Invoice প্রিন্ট</span></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-h rv"><span class="kicker">প্রশ্ন ও উত্তর</span><h2>সাধারণ কিছু প্রশ্ন</h2></div>
+    <div class="faq rv">
+      <details><summary>প্রতি মাসে কি টাকা দিতে হবে?</summary><p>না। প্যাকেজের দাম এককালীন। মাসিক মেইনটেন্যান্স (৳৫০০/মাস থেকে) শুধু চাইলে নেবেন। ডোমেইন আর সার্ভারের খরচ, যদি লাগে, আলাদা।</p></details>
+      <details><summary>কত দিনে চালু হবে?</summary><p>সাধারণত ২ থেকে ৭ দিনের মধ্যে, আপনার লোগো, তথ্য আর ইউনিভার্সিটি তালিকা কত দ্রুত পাই তার উপর।</p></details>
+      <details><summary>টাকা কীভাবে দেব?</summary><p>৫০% অগ্রিম দিলে কাজ শুরু হয়, বাকি ৫০% ওয়েবসাইট আর CRM চালু হওয়ার পর।</p></details>
+      <details><summary>ডেমোতে "NovaPath" লেখা কেন?</summary><p>ওটা শুধু উদাহরণ নাম। কেনার পর সব জায়গায় আপনার এজেন্সির নাম, লোগো আর রং বসানো হবে।</p></details>
+      <details><summary>স্টুডেন্টদের ডেটা কোথায় থাকে?</summary><p>আপনার নিজের database আর Google Sheet-এ। অন্য কোনো কোম্পানির সার্ভারে আটকে থাকে না, তাই ডেটা সবসময় আপনার।</p></details>
+      <details><summary>শুধু ওয়েবসাইট নিয়ে পরে CRM নেওয়া যাবে?</summary><p>হ্যাঁ। Starter (৳৯৯৯) দিয়ে শুরু করে পরে CRM আর Student Portal যোগ করা যায়। কত লাগবে WhatsApp-এ জিজ্ঞেস করুন।</p></details>
+      <details><summary>কেনার আগে নিজে দেখা যাবে?</summary><p>হ্যাঁ। demo.sayeedi.me-তে ওয়েবসাইট আর demo.sayeedi.me/crm-এ CRM নিজে চালিয়ে দেখুন। চাইলে WhatsApp-এ ১৫ মিনিটে পুরোটা দেখিয়ে দেব।</p></details>
+    </div>
   </div>
 </section>
 
 <section id="contact" style="padding-top:0">
   <div class="wrap">
-    <div class="cta">
-      <div><h2>লাইভ ডেমো দেখতে চান?</h2><p>ফোন বা WhatsApp করুন। ১৫ মিনিটে পুরো ওয়েবসাইট আর CRM ঘুরিয়ে দেখাব, আপনার অফিসের কাজের সাথে মিলিয়ে।</p>
-        <div class="cta-btns"><a class="wa" data-c="wa-btn" href="#">💬 WhatsApp-এ মেসেজ দিন</a><a class="dm" href="https://demo.sayeedi.me" target="_blank" rel="noopener">▶ লাইভ ডেমো চালান</a></div>
+    <div class="cta rv">
+      <div><h2>আজই আপনার অফিস গুছিয়ে নিন</h2><p>WhatsApp করুন বা অর্ডার দিন। ১৫ মিনিটে পুরো ওয়েবসাইট আর CRM ঘুরিয়ে দেখাব, আপনার অফিসের কাজের সাথে মিলিয়ে।</p>
+        <div class="btns"><a class="btn btn-wa" data-wa="" data-t="contact" href="#contact">💬 WhatsApp-এ মেসেজ দিন</a><button class="btn btn-o" data-order="business" data-t="contact">🛒 অর্ডার করুন</button></div>
         <div class="cta-steps"><span>৫০% অগ্রিম, বাকি চালু হওয়ার পর</span><span>২–৭ দিনে সেটআপ</span><span>বাংলায় ট্রেনিং</span></div></div>
       <div class="contact">
-        <div class="row" data-c="whatsapp"><span class="ic" style="background:#dcf8e7">💬</span><div><small>WhatsApp</small><b><a></a></b></div></div>
+        <div class="row" data-c="whatsapp"><span class="ic" style="background:#dcf8e7">💬</span><div><small>WhatsApp</small><b><a data-t="contact-row"></a></b></div></div>
         <div class="row" data-c="phone"><span class="ic" style="background:var(--ps)">📞</span><div><small>ফোন</small><b><a></a></b></div></div>
-        <div class="row"><span class="ic" style="background:var(--os)">🌐</span><div><small>লাইভ ডেমো — ওয়েবসাইট</small><b><a href="https://demo.sayeedi.me" target="_blank" rel="noopener">demo.sayeedi.me</a></b></div></div>
-        <div class="row"><span class="ic" style="background:var(--os)">📊</span><div><small>লাইভ ডেমো — CRM (ID: admin · পাসওয়ার্ড: 12345678)</small><b><a href="https://demo.sayeedi.me/crm/" target="_blank" rel="noopener">demo.sayeedi.me/crm</a></b></div></div>
+        <div class="row"><span class="ic" style="background:var(--os)">🌐</span><div><small>লাইভ ডেমো: ওয়েবসাইট</small><b><a href="https://demo.sayeedi.me" target="_blank" rel="noopener" data-t="contact-row">demo.sayeedi.me</a></b></div></div>
+        <div class="row"><span class="ic" style="background:var(--os)">📊</span><div><small>লাইভ ডেমো: CRM (ID: admin · পাসওয়ার্ড: 12345678)</small><b><a href="https://demo.sayeedi.me/crm/" target="_blank" rel="noopener" data-t="contact-row">demo.sayeedi.me/crm</a></b></div></div>
         <div class="row" data-c="facebook"><span class="ic" style="background:#e3ebfb">📘</span><div><small>Facebook</small><b><a target="_blank" rel="noopener"></a></b></div></div>
         <div class="row" data-c="email"><span class="ic" style="background:#f1eefb">✉️</span><div><small>ইমেইল</small><b><a></a></b></div></div>
       </div>
@@ -244,25 +459,130 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:26px 0 40px}
   </div>
 </section>
 
-<footer>তৈরি ও বিক্রয়: <b>sayeedi.me</b> · ডেমোর "NovaPath" নামটা উদাহরণ মাত্র — কেনার পর সব জায়গায় আপনার এজেন্সির নাম ও লোগো বসবে।</footer>
+<footer>তৈরি ও বিক্রয়: <b>sayeedi.me</b> · ডেমোর "NovaPath" নামটা উদাহরণ মাত্র, কেনার পর সব জায়গায় আপনার এজেন্সির নাম ও লোগো বসবে। · <a href="privacy.html">প্রাইভেসি পলিসি</a></footer>
+
+<a class="wa-float" data-wa="" data-t="float" href="#contact" aria-label="WhatsApp-এ মেসেজ দিন"><span class="tip">প্রশ্ন আছে? WhatsApp করুন</span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.5 1.8 6.4L3.2 29l7.2-1.9c1.8 1 3.8 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.6S23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.1-4.2-.3-.4c-1-1.6-1.6-3.5-1.6-5.5C5.3 9.8 10.1 5.1 16 5.1s10.7 4.7 10.7 10.5S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.3-.3-.4-.6-.5z"/></svg></a>
+
+<div class="mbar"><a class="btn btn-wa" data-wa="" data-t="mbar" href="#contact">💬 WhatsApp</a><button class="btn btn-o" data-order="business" data-t="mbar">🛒 অর্ডার করুন</button></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="mbox" id="mbox">
+    <button class="mx" type="button" data-close aria-label="বন্ধ করুন">×</button>
+    <form id="oform" novalidate>
+      <h3 id="mt">অর্ডার করুন</h3>
+      <p class="sub">তথ্য দিয়ে "WhatsApp-এ অর্ডার পাঠান" চাপুন। আমরা WhatsApp-এ কনফার্ম করে কাজ শুরু করব।</p>
+      <div class="sum"><span id="sumName">Business</span><b id="sumPrice">৳৩,৪৯৯</b></div>
+      <div class="fld"><label for="f-pkg">প্যাকেজ</label><select id="f-pkg" name="pkg">
+        <option value="starter">Starter: শুধু ওয়েবসাইট (৳৯৯৯)</option>
+        <option value="business">Business: ওয়েবসাইট + CRM + Student Portal (৳৩,৪৯৯)</option>
+        <option value="premium">Premium: সব কিছু, পুরো দায়িত্বে (৳৮,৯৯৯)</option></select></div>
+      <div class="fld"><label for="f-name">আপনার নাম *</label><input id="f-name" name="name" autocomplete="name" required><span class="err">নাম লিখুন</span></div>
+      <div class="fld"><label for="f-org">এজেন্সি / অফিসের নাম *</label><input id="f-org" name="org" autocomplete="organization" required><span class="err">এজেন্সির নাম লিখুন</span></div>
+      <div class="fld"><label for="f-phone">WhatsApp / ফোন নাম্বার *</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required><span class="err">সঠিক নাম্বার লিখুন (১১ সংখ্যা)</span></div>
+      <div class="fld"><label for="f-city">শহর</label><input id="f-city" name="city" autocomplete="address-level2" placeholder="যেমন: ঢাকা"></div>
+      <div class="fld"><label for="f-note">কিছু জানাতে চাইলে</label><textarea id="f-note" name="note" rows="2"></textarea></div>
+      <button class="btn btn-wa btn-block" type="submit">💬 WhatsApp-এ অর্ডার পাঠান</button>
+      <p class="small">এখন কোনো টাকা লাগবে না। কাজ শুরুর আগে ৫০% অগ্রিম, বাকি চালু হওয়ার পর। আপনার তথ্য শুধু এই অর্ডারের জন্য ব্যবহার হবে (<a href="privacy.html">প্রাইভেসি পলিসি</a>)।</p>
+    </form>
+    <div class="done"><div class="big">✅</div><h3>প্রায় হয়ে গেছে!</h3><p>WhatsApp খুলেছে। মেসেজটা <b>Send</b> করলেই অর্ডার আমাদের কাছে পৌঁছাবে।</p><a class="btn btn-wa" id="reopen" target="_blank" rel="noopener" href="#">WhatsApp না খুললে এখানে চাপুন</a><p class="small">অথবা কল করুন: <a data-phone href="#">01849-710128</a></p></div>
+  </div>
+</div>
+
 <script>
 /* ✏️ নিজের যোগাযোগ এখানে বসান। খালি ("") রাখলে সেই লাইন পাতায় দেখাবে না। */
 const CONTACT = {
   whatsapp: "8801849710128",   // দেশের কোডসহ, যেমন "8801712345678"
-  phone:    "01849-710128",   // যেমন "01712-345678"
-  facebook: "",   // যেমন "https://facebook.com/sayeedi.me"
-  email:    ""    // যেমন "hello@sayeedi.me"
+  phone:    "01849-710128",    // যেমন "01712-345678"
+  facebook: "",                // যেমন "https://facebook.com/sayeedi.me"
+  email:    ""                 // যেমন "hello@sayeedi.me"
+};
+const PKG = {
+  starter:  { name: "Starter (শুধু ওয়েবসাইট)", price: "৳৯৯৯", value: 999 },
+  business: { name: "Business (ওয়েবসাইট + CRM + Student Portal)", price: "৳৩,৪৯৯", value: 3499 },
+  premium:  { name: "Premium (সব কিছু, পুরো দায়িত্বে)", price: "৳৮,৯৯৯", value: 8999 }
 };
 (function () {
-  const wa = CONTACT.whatsapp.replace(/\D/g, ""), msg = encodeURIComponent("আসসালামু আলাইকুম, আমি ওয়েবসাইট + CRM-এর ব্যাপারে জানতে চাই।");
+  const wa = CONTACT.whatsapp.replace(/\D/g, "");
+  const DEF = "আসসালামু আলাইকুম, আমি ওয়েবসাইট + CRM-এর ব্যাপারে জানতে চাই।";
+  const waLink = (t) => "https://wa.me/" + wa + "?text=" + encodeURIComponent(t || DEF);
+  const track = (ev, p, custom) => { try { if (window.fbq) fbq(custom ? "trackCustom" : "track", ev, p || {}); } catch (e) {} };
+  const bn = (n) => String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+
+  /* যোগাযোগের লাইন */
   const set = (k, text, href) => { const r = document.querySelector('[data-c="' + k + '"]'); if (!r) return;
     if (!text) { r.remove(); return; } const a = r.querySelector("a"); a.textContent = text; a.href = href; };
-  set("whatsapp", wa && wa.replace(/^880(\d{4})(\d{6})$/, "+880 $1-$2"), "https://wa.me/" + wa + "?text=" + msg);
+  set("whatsapp", wa && wa.replace(/^880(\d{4})(\d{6})$/, "+880 $1-$2"), waLink());
   set("phone", CONTACT.phone, "tel:" + CONTACT.phone.replace(/[^\d+]/g, ""));
   set("facebook", CONTACT.facebook && CONTACT.facebook.replace(/^https?:\/\/(www\.)?/, ""), CONTACT.facebook);
   set("email", CONTACT.email, "mailto:" + CONTACT.email);
-  const b = document.querySelector('[data-c="wa-btn"]');
-  if (wa) { b.href = "https://wa.me/" + wa + "?text=" + msg; b.target = "_blank"; b.rel = "noopener"; } else b.remove();
+  document.querySelectorAll("[data-wa]").forEach((a) => { if (!wa) { a.remove(); return; } a.href = waLink(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll("[data-phone]").forEach((a) => { a.href = "tel:" + CONTACT.phone.replace(/[^\d+]/g, ""); a.textContent = CONTACT.phone; });
+
+  /* ক্লিক ট্র্যাকিং (Meta Pixel) */
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a"); if (!a) return;
+    const h = a.getAttribute("href") || "", where = a.dataset.t || "";
+    if (h.indexOf("wa.me") > -1) track("Contact", { method: "whatsapp", content_name: where });
+    else if (h.indexOf("tel:") === 0) track("Contact", { method: "phone", content_name: where });
+    else if (h.indexOf("demo.sayeedi.me") > -1) track("DemoClick", { where: where }, true);
+  });
+
+  /* অর্ডার ফর্ম */
+  const modal = document.getElementById("modal"), box = document.getElementById("mbox"), form = document.getElementById("oform");
+  const sel = document.getElementById("f-pkg");
+  const showPkg = () => { const p = PKG[sel.value]; document.getElementById("sumName").textContent = p.name; document.getElementById("sumPrice").textContent = p.price; };
+  sel.addEventListener("change", showPkg);
+  const openOrder = (key, where) => {
+    sel.value = PKG[key] ? key : "business"; showPkg(); box.classList.remove("ok");
+    modal.classList.add("open"); document.body.style.overflow = "hidden";
+    setTimeout(() => document.getElementById("f-name").focus(), 50);
+    const p = PKG[sel.value]; track("InitiateCheckout", { content_name: p.name, value: p.value, currency: "BDT", content_category: where || "" });
+  };
+  const close = () => { modal.classList.remove("open"); document.body.style.overflow = ""; };
+  document.querySelectorAll("[data-order]").forEach((b) => b.addEventListener("click", () => openOrder(b.dataset.order, b.dataset.t)));
+  modal.addEventListener("click", (e) => { if (e.target === modal || e.target.closest("[data-close]")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+  const toEn = (s) => s.replace(/[০-৯]/g, (d) => "০১২৩৪৫৬৭৮৯".indexOf(d));
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = (id) => document.getElementById(id).value.trim();
+    const phone = toEn(v("f-phone")).replace(/[^\d]/g, "").replace(/^(88)?/, "");
+    const checks = [["f-name", v("f-name").length > 1], ["f-org", v("f-org").length > 1], ["f-phone", /^01\d{9}$/.test(phone)]];
+    let ok = true; checks.forEach(([id, good]) => { document.getElementById(id).parentNode.classList.toggle("bad", !good); if (!good) ok = false; });
+    if (!ok) return;
+    const p = PKG[sel.value];
+    const msg = "আসসালামু আলাইকুম, আমি অর্ডার করতে চাই।\n\nপ্যাকেজ: " + p.name + " - " + p.price +
+      "\nনাম: " + v("f-name") + "\nএজেন্সি: " + v("f-org") + "\nনাম্বার: " + phone + (v("f-city") ? "\nশহর: " + v("f-city") : "") + (v("f-note") ? "\nনোট: " + v("f-note") : "");
+    const link = waLink(msg);
+    track("Lead", { content_name: p.name, value: p.value, currency: "BDT" });
+    document.getElementById("reopen").href = link;
+    box.classList.add("ok");
+    window.open(link, "_blank", "noopener");
+  });
+
+  /* ঘুরতে থাকা লেখা */
+  const words = ["lead", "follow-up", "ভিসা", "EMGS", "IELTS ক্লাস", "টাকার হিসাব"]; let wi = 0; const rot = document.getElementById("rot");
+  if (rot && !matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { rot.classList.add("out"); setTimeout(() => { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove("out"); }, 350); }, 2400);
+
+  /* স্ক্রল করলে উঠে আসা, সংখ্যা গোনা, ভিডিও চালু, প্যাকেজ দেখা */
+  let sawPk = false;
+  const io = new IntersectionObserver((ents) => ents.forEach((en) => {
+    if (!en.isIntersecting) return; const el = en.target;
+    if (el.classList.contains("rv")) { el.classList.add("in"); io.unobserve(el); }
+    if (el.dataset.count) { const end = +el.dataset.count, suf = el.dataset.suf || ""; let t0 = null;
+      const step = (t) => { t0 = t0 || t; const k = Math.min(1, (t - t0) / 1100); el.textContent = bn(Math.round(end * (1 - Math.pow(1 - k, 3)))) + suf; if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); io.unobserve(el); }
+    if (el.id === "packages" && !sawPk) { sawPk = true; track("ViewContent", { content_name: "packages" }); io.unobserve(el); }
+    if (el.id === "vid") { if (!el.src) el.src = el.dataset.src; el.play().catch(() => {}); }
+  }), { threshold: 0.15 });
+  document.querySelectorAll(".rv,[data-count],#packages,#vid").forEach((el) => io.observe(el));
+  const vid = document.getElementById("vid"), snd = document.getElementById("snd"); let played = false;
+  snd.addEventListener("click", () => { if (!vid.src) vid.src = vid.dataset.src; vid.muted = !vid.muted; vid.play().catch(() => {}); snd.textContent = vid.muted ? "🔊 সাউন্ড চালু" : "🔇 সাউন্ড বন্ধ";
+    if (!played) { played = true; track("VideoPlay", { video: "demo-27s" }, true); } });
+
+  /* উপরের স্টিকি মেনু */
+  const nav = document.getElementById("nav");
+  addEventListener("scroll", () => nav.classList.toggle("show", scrollY > 620), { passive: true });
 })();
 </script>
 </body>
